@@ -1,0 +1,18 @@
+body {
+    transition: 0.3s;
+}
+
+.noche {
+    background-color: #333 !important;
+    color: white !important;
+}
+
+.noche section,
+.noche .card {
+    background-color: #444 !important;
+    color: white !important;
+}
+
+.resaltar-seccion {
+    background-color: #d1ecf1 !important;
+}
